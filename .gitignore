@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.kaggle/
+*.pyc
+*.pyo
+*.pyd
+*.log
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+exports/*
+!exports/.gitkeep
